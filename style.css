@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --rotate: 30deg;
+    --hour: 0deg;
+    --min: 0deg;
+    --sec: 0deg;
+}
+
+body {
+    background: #2a85a8;
+    background: linear-gradient(90deg, rgba(42, 133, 168, 1) 0%, rgba(57, 222, 237, 1) 44%, rgba(87, 199, 133, 1) 99%);
+    height: 300px;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+#clock {
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+    border: 8px solid black;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+}
+
+#time {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.text {
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    position: absolute;
+}
+
+.text-1 {
+    --rotation: 1;
+}
+
+.text-2 {
+    --rotation: 2;
+}
+
+.text-3 {
+    --rotation: 3;
+}
+
+.text-4 {
+    --rotation: 4;
+}
+
+.text-5 {
+    --rotation: 5;
+}
+
+.text-6 {
+    --rotation: 6;
+}
+
+.text-7 {
+    --rotation: 7;
+}
+
+.text-8 {
+    --rotation: 8;
+}
+
+.text-9 {
+    --rotation: 9;
+}
+
+.text-10 {
+    --rotation: 10;
+}
+
+.text-11 {
+    --rotation: 11;
+}
+
+.text-12 {
+    --rotation: 12;
+}
+
+.text:nth-child(n) {
+    transform: rotate(calc(var(--rotation) * var(--rotate)));
+}
+
+.timer-pointer-container {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+
+.time-pointer {
+    width: 50%;
+    height: 2px;
+    background-color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform-origin: 0;
+    transform: translate(-100% , -50%);
+    border-radius: 6px;
+}
+
+#min-pointer {
+    width: 40%;
+    transform: rotate(var(--min));
+}
+
+#sec-pointer {
+    height: 2px;
+    width: 45%;
+    transform: rotate(var(--sec));
+}
+
+#hour-pointer {
+    transform: rotate(var(--hour));
+    width: 30%;
+    height: 6px;
+}
